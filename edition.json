@@ -1,33 +1,110 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-03T19:20:30.424792+00:00",
   "stories": [
     {
-      "category": "AI & chips",
-      "title": "Amazon expands its AI stack with an open-weight model and a new inference chip",
-      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
-      "date": "2026-12-01",
-      "source": "Reuters",
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Amazon_Spheres.jpg",
-        "caption": "Amazon headquarters, 2019",
-        "author": "Buiobuione",
-        "page": "https://commons.wikimedia.org/wiki/File:Amazon_Spheres.jpg",
-        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
-      }
+      "category": "Hardware",
+      "title": " Save $90 on this 3-item gaming combo with Ryzen 7 5800X3D, 32GB RAM, and Asus TUF Gaming motherboard from Newegg ",
+      "url": "https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig",
+      "date": "2026-12-03T15:16:15+00:00",
+      "source": "www.tomshardware.com"
+    },
+    {
+      "category": "Hardware",
+      "title": " GameStop\u2019s 14,000-item eBay auction of gaming memorabilia reaches $100 million ",
+      "url": "https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead",
+      "date": "2026-12-03T15:06:57+00:00",
+      "source": "www.tomshardware.com"
+    },
+    {
+      "category": "Hardware",
+      "title": " Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft ",
+      "url": "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software",
+      "date": "2026-12-03T15:00:25+00:00",
+      "source": "www.tomshardware.com"
+    },
+    {
+      "category": "Hardware",
+      "title": " Nvidia made a secret agreement with the Chinese Communist Party, House Select claims ",
+      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+      "date": "2026-12-03T14:30:00+00:00",
+      "source": "www.tomshardware.com"
+    },
+    {
+      "category": "AI & research",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "date": "2026-12-03T14:00:00+00:00",
+      "source": "openai.com"
+    },
+    {
+      "category": "Hardware",
+      "title": " Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm ",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
+      "date": "2026-12-03T13:52:34+00:00",
+      "source": "www.tomshardware.com"
+    },
+    {
+      "category": "AI & research",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "date": "2026-12-03T12:00:00+00:00",
+      "source": "openai.com"
+    },
+    {
+      "category": "AI & research",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "date": "2026-12-03T08:00:00+00:00",
+      "source": "openai.com"
+    },
+    {
+      "category": "AI & research",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "date": "2026-12-02T20:00:00+00:00",
+      "source": "openai.com"
+    },
+    {
+      "category": "AI & research",
+      "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "date": "2026-12-02T20:00:00+00:00",
+      "source": "openai.com"
     },
     {
       "category": "Security",
-      "title": "Tech firms back a faster move to post-quantum security",
-      "url": "https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf",
-      "date": "2026-12-03",
-      "source": "AP News",
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/IBM_Quantum_Computer_Demo.jpg",
-        "caption": "IBM quantum computer exhibit, 2024",
-        "author": "Dev Jadiya",
-        "page": "https://commons.wikimedia.org/wiki/File:IBM_Quantum_Computer_Demo.jpg",
-        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
-      }
+      "title": "Defense Critical Infrastructure Community Coordination Guide",
+      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+      "date": "2026-12-02T12:00:00+00:00",
+      "source": "www.cisa.gov"
+    },
+    {
+      "category": "Security",
+      "title": "Nextgen Healthcare Mirth Connect",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "date": "2026-12-01T12:00:00+00:00",
+      "source": "www.cisa.gov"
+    },
+    {
+      "category": "Security",
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "date": "2026-12-01T12:00:00+00:00",
+      "source": "www.cisa.gov"
+    },
+    {
+      "category": "Security",
+      "title": "WAGO OS Linux",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "date": "2026-12-01T12:00:00+00:00",
+      "source": "www.cisa.gov"
+    },
+    {
+      "category": "Security",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "date": "2026-11-30T12:00:00+00:00",
+      "source": "www.cisa.gov"
     }
   ],
   "errors": []

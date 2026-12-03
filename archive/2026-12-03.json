@@ -1,0 +1,34 @@
+{
+  "updated": "2026-12-03",
+  "stories": [
+    {
+      "category": "AI & chips",
+      "title": "Amazon expands its AI stack with an open-weight model and a new inference chip",
+      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
+      "date": "2026-12-01",
+      "source": "Reuters",
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Amazon_Spheres.jpg",
+        "caption": "Amazon headquarters, 2019",
+        "author": "Buiobuione",
+        "page": "https://commons.wikimedia.org/wiki/File:Amazon_Spheres.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "category": "Security",
+      "title": "Tech firms back a faster move to post-quantum security",
+      "url": "https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf",
+      "date": "2026-12-03",
+      "source": "AP News",
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/IBM_Quantum_Computer_Demo.jpg",
+        "caption": "IBM quantum computer exhibit, 2024",
+        "author": "Dev Jadiya",
+        "page": "https://commons.wikimedia.org/wiki/File:IBM_Quantum_Computer_Demo.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    }
+  ],
+  "errors": []
+}
